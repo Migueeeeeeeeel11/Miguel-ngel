@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Sales Prediction Dashboard",
+  "description": "An interactive web application that uses multiple linear regression to predict sales from user-uploaded data (Excel, CSV, TXT). The app provides a minimalist dashboard with descriptive statistics, model equations, R-squared value, multiple charts, and an AI-powered analysis of the results.",
+  "requestFramePermissions": []
+}
